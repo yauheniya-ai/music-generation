@@ -2,6 +2,12 @@
 
 A Python script for generating music from text prompts using Meta's [MusicGen](https://huggingface.co/docs/transformers/model_doc/musicgen) model via Hugging Face Transformers. MusicGen is a single-stage transformer language model developed by Meta AI that generates high-quality music conditioned on text descriptions or audio prompts, trained on 20,000 hours of licensed music from ShutterStock, Pond5, and Meta's internal music collection. Their code is released under MIT license while the model weights are released under CC-BY-NC 4.0 (non-commercial use only), meaning the generated music can be used for research and personal projects but requires separate licensing for commercial applications.
 
+<div align="center">
+  <img src="./scripts/waveform_spectrogram.png" alt="Waveform (top) and spectrogram (bottom) for the generated music sample" />
+  <br>
+  <em>Fig. 1: Waveform (top) and spectrogram (bottom) for the generated music sample</em>
+</div>
+
 ## Requirements
 
 - Python 3.10+
@@ -66,5 +72,7 @@ rm -rf __pycache__
 <div align="center">
   <img src="Screenshot.png" alt="MusicGen Model Loading and Generation Progress" />
   <br>
-  <em>MusicGen Model Loading and Generation Progress</em>
+  <em>Fig. 2: MusicGen Model Loading and Generation Progress</em>
 </div>
+
+
